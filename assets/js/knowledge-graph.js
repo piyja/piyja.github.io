@@ -35,7 +35,12 @@
 
   function buildGraph(data) {
     allNodes = data.nodes;
-    allLinks = data.links;
+    const nodeIds = new Set(allNodes.map(node => node.id));
+    allLinks = data.links.filter(link => {
+      const source = typeof link.source === "object" ? link.source.id : link.source;
+      const target = typeof link.target === "object" ? link.target.id : link.target;
+      return nodeIds.has(source) && nodeIds.has(target);
+    });
 
     const container = document.getElementById("knowledge-graph");
     if (!container) return;

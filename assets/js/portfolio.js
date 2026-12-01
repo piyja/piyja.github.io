@@ -6,6 +6,10 @@
   var root = document.querySelector("[data-portfolio]");
   if (!root) return;
 
+  // Keep the content visible when this script is unavailable; CSS applies
+  // reveal transitions only after the behavior has initialized.
+  root.classList.add("pf-js");
+
   // Fallback for engines without CSS `:has()` — lets the stylesheet break the
   // portfolio out of the al-folio container.
   document.body.classList.add("pf-page");

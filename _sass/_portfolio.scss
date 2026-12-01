@@ -801,21 +801,12 @@ body.pf-page > .container {
 // ── Scroll reveal ─────────────────────────────────────────────────────────────
 
 .pf-reveal {
-  opacity: 0;
-  transform: translateY(18px);
-  transition: opacity 0.6s ease, transform 0.6s ease;
-}
-
-.pf-reveal.pf-is-visible {
   opacity: 1;
-  transform: none;
 }
 
 @media (prefers-reduced-motion: reduce) {
   .pf-reveal {
     opacity: 1;
-    transform: none;
-    transition: none;
   }
 
   .pf-spotlight,

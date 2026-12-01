@@ -6,6 +6,10 @@ slug: we-are-developers-2026-trip-report
 description: "A trip report from We Are Developers 2026 in Berlin — workshops, talks, booth visits, and key takeaways on Edge AI, inference optimisation, and the agentic wave."
 tags: [Edge AI, Agents, Inference, Conferences]
 categories: [Field Notes]
+links:
+  - audio-to-audio-llm-inference
+  - inferencing-a-llm
+  - making-agentic-applications
 giscus_comments: false
 toc:
   sidebar: left

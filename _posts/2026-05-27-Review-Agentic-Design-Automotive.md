@@ -13,6 +13,7 @@ toc:
 links:
   - context-engineering
   - coding-agents-workflow
+  - audio-to-audio-llm-inference
 ---
 
 ## About the article - [How to Build In-Vehicle AI Agents with NVIDIA: From Cloud to Car](https://developer.nvidia.com/blog/how-to-build-in-vehicle-ai-agents-with-nvidia-from-cloud-to-car/) {#about}

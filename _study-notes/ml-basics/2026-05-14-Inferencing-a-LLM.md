@@ -2,9 +2,13 @@
 layout: post
 title: Inferencing a LLM
 date: 2026-05-14
+slug: inferencing-a-llm
 description: In this post, we will explore the various techniques and strategies for optimizing inference in large language models (LLMs). We will discuss methods for reducing latency, improving throughput, and managing resource constraints during inference.
 tags: MLSystems, LLM
 category: ml-basics
+links:
+  - inside-out-of-a-llm
+  - building-blocks-of-an-llm
 chart:
   vega_lite: true
 giscus_comments: false

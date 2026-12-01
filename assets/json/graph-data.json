@@ -6,7 +6,7 @@
     {% for item in all_nodes %}
     {% if item.slug %}
     {
-      "id": {{ item.slug | jsonify }},
+      "id": {{ item.slug | slugify | jsonify }},
       "title": {{ item.title | jsonify }},
       "description": {{ item.description | default: "" | jsonify }},
       "url": "{{ item.url | relative_url }}",
@@ -45,10 +45,10 @@
   ],
   "links": [
     {% assign edge_list = "" %}
-    {% for item in site['study-notes'] %}
+    {% for item in all_nodes %}
       {% if item.slug and item.links %}
         {% for target in item.links %}
-          {% capture edge %}{{ item.slug }}|||{{ target }}{% endcapture %}
+          {% capture edge %}{{ item.slug | slugify }}|||{{ target | slugify }}{% endcapture %}
           {% if edge_list == "" %}
             {% assign edge_list = edge %}
           {% else %}

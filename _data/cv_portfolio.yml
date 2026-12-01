@@ -53,12 +53,13 @@ experience:
       assistant, at the intersection of embedded systems and highly optimised
       edge-AI models.
     highlights:
-      - "Own the software architecture for in-cabin assistant features, spanning embedded Linux targets through to the in-vehicle backend."
+      - "Own the software architecture for in-cabin assistant features, spanning Android and embedded Linux targets through to the in-vehicle backend."
       - "Optimise edge-AI models for constrained automotive hardware — latency and memory budgets are a hard part of the problem, not a nice-to-have."
       - "Develop and deploy agentic AI systems, moving beyond command-response models toward agents that anticipate user needs."
       - "Bridge product and implementation: translate ambiguous user requirements into concrete technical tradeoffs the team can act on."
     stack:
       - "C++20"
+      - "Android Auto"
       - "Embedded Linux"
       - "Edge AI"
       - "Automotive"
@@ -106,25 +107,6 @@ projects:
       - "Embedded"
       - "AI Agents"
       - "Zero-Dependency"
-
-  - title: "piyja.github.io"
-    blurb: "This site — a Jekyll knowledge graph that links every note, post and study document together."
-    detail: >-
-      A personal site built on the al-folio theme and extended well past its
-      original scope. It merges three separate content collections — notes,
-      blog posts and study documents — into a single force-directed knowledge
-      graph at build time, then resolves wiki-links at runtime to wire in
-      relationships nobody declared. Clicking any node pulls the rendered page
-      and opens it in a side panel without leaving the graph.
-    url: "/"
-    repo: "https://github.com/piyja/piyja.github.io"
-    year: "2026"
-    featured: true
-    tags:
-      - "Jekyll"
-      - "Liquid"
-      - "D3.js"
-      - "Graph Viz"
 
 skills:
   - group: "Languages"

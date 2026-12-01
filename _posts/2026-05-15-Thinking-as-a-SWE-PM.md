@@ -5,6 +5,9 @@ date: 2026-05-18
 description: In this post, I share my personal reflections on my journey as a design engineer and software engineer, and how I approach problems, think abstractly, and plan for the future.
 tags: Thoughts
 categories: [Field Notes]
+links:
+  - book-review-fundamentals-of-software-architecture
+  - book-review-for-c-design-pattern
 chart:
   vega_lite: true
 giscus_comments: false

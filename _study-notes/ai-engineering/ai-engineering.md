@@ -6,6 +6,7 @@ tags: [MLSystems, LLM, MLOps]
 links:
   - context-engineering
   - coding-agents-workflow
+  - making-agentic-applications
 category: ai-engineering
 ---
 

@@ -6,6 +6,9 @@ slug: audio-to-audio-llm-inference
 description: "A ground-up explanation of how audio LLMs tokenize, reason over, and synthesize speech."
 tags: [LLM, Inference, Audio, On-device]
 categories: [Field Notes, ai-engineering]
+links:
+  - inferencing-a-llm
+  - making-agentic-applications
 toc:
   sidebar: left
 ---

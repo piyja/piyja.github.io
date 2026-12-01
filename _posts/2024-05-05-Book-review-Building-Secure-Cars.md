@@ -5,6 +5,9 @@ date: 2024-05-05
 description: Book review - Building secure cars - Assuring the Automotive Software Development Lifecycle - by Dennis Kengo Oka
 tags: Automotive, Security
 categories: [Field Notes]
+links:
+  - why-automotive-software-is-moving-towards-adaptive-autosar
+  - review-agentic-design-automotive
 chart:
   vega_lite: true
 giscus_comments: false

@@ -2,9 +2,13 @@
 layout: post
 title: Inside Out of a LLM
 date: 2026-05-14
+slug: inside-out-of-a-llm
 description: In this post, we will explore the inner workings of LLMs and how they are designed and built. Basic concepts which build LLM will be discussed here.
 tags: MLSystems, LLM
 category: ml-basics
+links:
+  - inferencing-a-llm
+  - building-blocks-of-an-llm
 chart:
   vega_lite: true
 giscus_comments: false

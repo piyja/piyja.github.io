@@ -5,6 +5,9 @@ date: 2024-03-09 00:20:00
 description: Book review for Fundamentals of Software Architecture - Mark Richards and Neal Ford  
 tags: Book-reviews, Architecture, Design
 categories: [Field Notes]
+links:
+  - book-review-for-c-design-pattern
+  - thinking-as-a-swe-pm
 chart:
   vega_lite: true
 giscus_comments: false

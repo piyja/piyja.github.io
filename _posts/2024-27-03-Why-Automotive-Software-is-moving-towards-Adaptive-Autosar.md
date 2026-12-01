@@ -5,6 +5,9 @@ date: 2024-03-27 00:20:00
 description: What is adaptive about Adaptive AUTOSAR?
 tags: Automotive
 categories: [Field Notes]
+links:
+  - book-review-building-secure-cars
+  - book-review-fundamentals-of-software-architecture
 chart:
   vega_lite: true
 giscus_comments: false
