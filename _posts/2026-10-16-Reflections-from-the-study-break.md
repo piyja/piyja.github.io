@@ -26,7 +26,7 @@ I also wanted time to explore new skills and broaden my knowledge beyond the imm
 ## What I aspired to do in this break?
 I planned to study topics such as machine learning and its applications in physical robotics, while making room for personal growth and projects. I also wanted to spend time on hobbies like sketching on my reMarkable, and to be more present with family and friends.
 
-## How it went until now?
+## How it has being going on?
 
 Alas after three weeks of learning and practing the labs and projects I completed the Andrew Ng Machine learning Specilization course on Deeplearning.ai. I had taken a course in 2017 by Andreaw Ng, and hence this was a good entry point for revising the ML concepts and gain superior understanding into the model building with TensorFlow. 
 
@@ -34,11 +34,11 @@ Alas after three weeks of learning and practing the labs and projects I complete
 
 Next, I signed up for a deep learning course, with a focus on building more complex neural networks and understanding transformers. I have also been exploring the skills needed for Physical AI development.
 
-## Thoughts on what next? Trajectory into more impactful work
+## Thoughts on what is next for me? My trajectory into more impactful work
 My current work combines software development with an architect's responsibility to influence what we build and identify critical problems that can make the team more effective.
 
 Architects also solve developers' problems, advocate for new technology, build proofs of concept, and demonstrate ideas to stakeholders. These activities can influence designs toward solving users' problems. I want to understand how I can bring these parts of my experience together to do more impactful work in field applications roles by collaborating at higher intensity with the user.
 
-## Work on the soft skills 
+## Polishing rough edges of the soft skills 
 
 I structured sessions to practice my communication skills, especially through storytelling exercises, and learn more about conscious leadership principles.
