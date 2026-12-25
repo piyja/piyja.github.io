@@ -17,7 +17,9 @@ layout: default
 <div class="post">
   {% if page.header_image %}
     <figure class="post-header-image">
-      <img src="{{ page.header_image | relative_url }}" alt="{{ page.header_image_alt | default: page.title | escape }}">
+      <a href="{{ page.header_image | relative_url }}" target="_blank" rel="noopener" aria-label="Open full-size {{ page.title | escape }} image">
+        <img src="{{ page.header_image | relative_url }}" alt="{{ page.header_image_alt | default: page.title | escape }}">
+      </a>
     </figure>
   {% endif %}
   <header class="post-header">

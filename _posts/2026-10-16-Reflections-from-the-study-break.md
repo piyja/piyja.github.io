@@ -1,6 +1,6 @@
 ---
 layout: post
-title: Reflections from the study break
+title: Reflections from the study break 1/2
 header_image: /assets/img/illustrations/doodle_oct.png
 header_image_alt: 
 date: 2026-10-27

@@ -1,6 +1,6 @@
-___
+---
 layout: post
-title: Reflections from the study break
+title: Reflections from the study break 2/2
 header_image: /assets/img/posts/MistyNilgiris.jpeg
 header_image_alt: 
 date: 2026-12-01
