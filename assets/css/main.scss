@@ -22,14 +22,24 @@ $max-content-width: {{ site.max_width }};
 ;
 
 .post-header-image {
+  position: relative;
+  width: 100%;
+  aspect-ratio: 10 / 3;
+  overflow: hidden;
   margin: 0 0 1.5rem;
+
+  a {
+    display: block;
+    position: absolute;
+    inset: 0;
+  }
 
   img {
     display: block;
-    width: 30%;
+    width: 100%;
     max-width: 100%;
-    height: auto;
-    margin: 0 auto;
+    height: 100%;
+    object-fit: cover;
     border-radius: 0.5rem;
   }
 }

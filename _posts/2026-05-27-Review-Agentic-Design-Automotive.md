@@ -3,7 +3,7 @@ layout: post
 title: Review of Nvidia's article on Agentic Design for Automotive
 date: 2026-05-27
 description: 
-tags: MLOps, MLSystems
+tags: [MLOps, MLSystems]
 categories: [Field Notes]
 chart:
   vega_lite: true

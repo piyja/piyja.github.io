@@ -3,7 +3,7 @@ layout: post
 title: 
 date: 2024-01-11 00:20:00
 description: Book-review for C++ Design pattern – Klaus Iglberger
-tags: Design, Book-reviews, C++
+tags: [Design, Book-reviews, C++]
 categories: [Field Notes]
 links:
   - book-review-fundamentals-of-software-architecture
